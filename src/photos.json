@@ -187,5 +187,19 @@
   "pos": "50% 45%",
   "w": 1200,
   "h": 1600
+ },
+ "buddha": {
+  "file": "04.jpg",
+  "author": "Jeff Rozwadowski",
+  "title": "Dushanbe - National Museum of Antiquities - Buddhist Monastery at Ajinateppe - Sleeping Buddha (Buddha in Nirvana)",
+  "url": "https://commons.wikimedia.org/wiki/File:Dushanbe_-_National_Museum_of_Antiquities_-_Buddhist_Monastery_at_Ajinateppe_-_Sleeping_Buddha_%28Buddha_in_Nirvana%29.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "caption": "Buddha in Nirvana, from Ajina-Tepa.",
+  "alt": "Huge clay Buddha lying on its side on a long plinth, with its feet in the foreground and red carpet around it",
+  "filter": "silk",
+  "pos": "50% 55%",
+  "w": 960,
+  "h": 643
  }
 }
