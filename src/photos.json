@@ -236,5 +236,19 @@
   "pos": "50% 45%",
   "w": 1600,
   "h": 968
+ },
+ "rohat": {
+  "file": "13.jpg",
+  "author": "Veni",
+  "title": "Rohat Chaikhana",
+  "url": "https://commons.wikimedia.org/wiki/File:Rohat_Chaikhana.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "caption": "The Rohat teahouse before its demolition.",
+  "alt": "Open-air teahouse with slender white columns and painted ceilings, under a large rooftop sign in blue and red Cyrillic letters",
+  "filter": "silk",
+  "pos": "50% 45%",
+  "w": 1600,
+  "h": 1063
  }
 }
