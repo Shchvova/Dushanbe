@@ -201,5 +201,40 @@
   "pos": "50% 55%",
   "w": 960,
   "h": 643
+ },
+ "plov": {
+  "file": "n1671048116810.jpg",
+  "author": "Otabek Xatipov",
+  "title": "A plate of food with meat, rice and tomatoes",
+  "url": "https://unsplash.com/photos/a-plate-of-food-with-meat-rice-and-tomatoes-a85Px4ZCSK4",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license",
+  "caption": "A plate of plov.",
+  "alt": "Heaped plate of rice with carrots, shredded meat and quail eggs, on a dish with a bright ikat-patterned rim",
+  "filter": "silk",
+  "pos": "50% 70%",
+  "mix": 0.22,
+  "w": 1067,
+  "h": 1600
+ },
+ "dress": {
+  "file": "07.jpg",
+  "author": "Ilhoms",
+  "title": "Girls with Tajik traditional dress",
+  "url": "https://commons.wikimedia.org/wiki/File:Girls_with_Tajik_traditional_dress.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "caption": "Traditional dress in Tajikistan.",
+  "alt": "Four young women in white and red traditional dresses with diamond patterns, white veils and red boots, standing under trees",
+  "filter": "silk",
+  "crop": [
+   0.08,
+   0.12,
+   0.92,
+   0.88
+  ],
+  "pos": "50% 45%",
+  "w": 1600,
+  "h": 968
  }
 }
