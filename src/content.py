@@ -39,7 +39,7 @@ HERITAGE = [
   lead="Kohi Navruz was planned as a very large teahouse. It became a palace where carvers, plasterers and mosaic makers filled hall after hall.",
   facts=[("12","halls, each in its own craft"),("4,000","people worked on it"),("40,000 m²","of floor space")],
   sections=[
-   ("Carved wood","The Guliston hall is the one to linger in. Woodcarvers from Khujand and Isfara worked its surfaces in dozens of kinds of timber, continuing a northern Tajik tradition.",None),
+   ("Carved wood","The Guliston hall is the one to linger in. Woodcarvers from Khujand and Isfara worked its surfaces in dozens of kinds of timber, continuing a northern Tajik tradition.","guliston"),
    ("Stone, plaster and gold","The Arzhang hall is a mosaic of semi-precious stone. Zarandud is gilded with gold leaf. Elsewhere look for ganch, the carved gypsum plaster found across Central Asia, here cut deep and painted in bright colour.",None),
    ("A working state building","The palace was completed around 2014 to 2015 and has hosted summits, including the CICA meeting of Asian leaders in June 2019. It can close to visitors when there is an official event.",None)],
   visit=[("Where","Ismoili Somoni Avenue, in the west of the centre"),("Hours","Listed in 2020 as Monday to Friday, 08:30 to 17:00. Confirm before going"),("Ticket","No reliable current price found"),("Time needed","About an hour")],
